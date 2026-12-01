@@ -1,4 +1,4 @@
-# Solutions to [Advent of Code 2024](https://adventofcode.com/)
+# Solutions to [Advent of Code 2024](https://adventofcode.com/2024)
 
 ## Progress
 | Day | Part 1 | Part 2 |
